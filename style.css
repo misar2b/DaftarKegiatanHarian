@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(to right , #87ceeb, #e0b0ff);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+h1 {
+    color: #4B0082;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+#itemForm {
+    background-image: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+#itemInput {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+#itemInput:focus {
+    border-color: blue;
+    outline: none;
+}
+
+#itemForm button {
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#itemForm button:hover {
+    background-color: white;
+    color: #007BFF;
+    border: 1px solid #007BFF;
+}
+
+#errorMessage {
+    color: red;
+    font-size: 0.8em;
+}
+
+#itemList {
+    list-style-type: none;
+    padding: 0;
+    width: 300px;
+}
+#itemList li {
+    padding: 5px;
+    margin-bottom: 8px;
+    color: #696969;
+    border-bottom: 1px dasq #ddd;
+}
+
+.invalid {
+    border-color: red !important;
+}
+.valid {
+    border-color: green !important;
+}
+
